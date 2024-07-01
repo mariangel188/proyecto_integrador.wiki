@@ -1,1 +1,1 @@
-**Proyecto Integrador: ** _Componente de Base de Datos Avanzada_
+**Proyecto Integrador:** _Componente de Base de Datos Avanzada_
