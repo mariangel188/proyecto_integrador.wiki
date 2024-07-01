@@ -1,0 +1,1 @@
+**_Modelo lógico E-R resultante_**
